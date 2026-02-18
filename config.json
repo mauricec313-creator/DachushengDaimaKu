@@ -1,0 +1,41 @@
+{
+  "osc": {
+    "sc_receive_port": 57120,
+    "sc_send_port": 57121,
+    "blender_receive_port": 9001,
+    "blender_send_port": 9002,
+    "node_listen_port": 57121
+  },
+  "http_port": 3000,
+  "audio": {
+    "sample_rate": 44100,
+    "feature_send_interval_ms": 100,
+    "heartbeat_interval_ms": 10000
+  },
+  "scheduler": {
+    "state_check_interval_ms": 5000,
+    "min_state_duration_ms": 10000,
+    "transition_matrix_update_interval_ms": 30000
+  },
+  "termination": {
+    "network_ping_interval_ms": 30000,
+    "network_fail_threshold": 3,
+    "heartbeat_timeout_ms": 10000,
+    "sc_restart_max_attempts": 3,
+    "cpu_temp_threshold": 95,
+    "memory_threshold_percent": 90,
+    "youtube_check_interval_ms": 60000
+  },
+  "ml": {
+    "feature_buffer_duration_ms": 600000,
+    "evaluation_interval_ms": 30000,
+    "matrix_adjustment_rate": 0.02,
+    "save_interval_ms": 3600000
+  },
+  "visual": {
+    "resolution": [1920, 1080],
+    "target_fps": 30,
+    "max_particles": 500,
+    "face_subdivisions": 64
+  }
+}

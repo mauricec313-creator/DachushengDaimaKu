@@ -1,0 +1,6 @@
+node_modules/
+logs/*.log
+.pids
+.DS_Store
+*.pyc
+__pycache__/

@@ -1,0 +1,15 @@
+{
+  "name": "av3ry-buyi-bridge",
+  "version": "1.0.0",
+  "description": "AV3RY-布依 自主电声实体 — Node.js中枢控制层",
+  "main": "bridge/server.js",
+  "scripts": {
+    "start": "node bridge/server.js",
+    "test": "echo \"Manual testing required — see README.md\""
+  },
+  "dependencies": {
+    "osc": "^2.4.0",
+    "systeminformation": "^5.0.0"
+  },
+  "license": "MIT"
+}
